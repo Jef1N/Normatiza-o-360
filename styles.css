@@ -80,6 +80,7 @@ button{font-family:inherit}
   text-align:left;color:rgba(255,255,255,.74);margin-bottom:clamp(18px,2.2vw,26px)}
 .eyebrow--light{border-color:rgba(5,12,27,.16);background:linear-gradient(180deg,rgba(5,12,27,.05),rgba(5,12,27,.012));color:rgba(5,12,27,.6)}
 .eyebrow-c{text-align:center}
+.hero-lockup{display:block;width:clamp(248px,32vw,372px);height:auto;margin-bottom:clamp(18px,2.2vw,26px)}
 .sec-lead{margin-top:22px;font-weight:300;font-size:18px;line-height:1.6;color:var(--muted)}
 .is-light .sec-lead,.alternativas .sec-lead,.entregas .sec-lead,.instrumentos .sec-lead{color:var(--ink-soft)}
 .grad-text{
@@ -608,12 +609,14 @@ h1,h2,h3,h4,.sec-title,.sec-title-sm,.faq-item summary{text-wrap:balance;hyphens
   /* mobile: foto vertical (casal no topo, navy embaixo para o texto) */
   .hero-photo{width:100%;opacity:1;background-image:url('assets/hero-socios-mobile.webp');background-position:center top}
   .hero-scrim{background:linear-gradient(180deg,rgba(0,1,29,0) 70%,rgba(0,1,29,.55) 86%,#00011d 100%)}
-  .hero-inner{min-height:auto;padding-top:92vw;padding-bottom:48px}
+  .hero-inner{min-height:auto;padding-top:85vw;padding-bottom:48px}
+  /* logo lockup: menor no mobile para manter o CTA acima da dobra */
+  .hero-lockup{width:190px;margin-bottom:14px}
   /* no mobile, prioriza a chamada acima da dobra: selos saem (repetem no Método) */
   .seals{display:none}
   .hero-title{font-size:clamp(27px,7vw,34px);line-height:1.14}
   .hero-sub{margin-top:18px;line-height:1.45}
-  .hero-actions{margin-top:22px}
+  .hero-actions{margin-top:18px}
   .metodo-grid{grid-template-columns:1fr;gap:18px}
   /* card mais alto: sobra mais imagem acima do texto (ancorado embaixo) */
   .method-card{aspect-ratio:4/5}
