@@ -222,7 +222,7 @@ h1,h2,h3,h4,.sec-title,.sec-title-sm,.faq-item summary{text-wrap:balance;hyphens
 /* ---------- ALTERNATIVAS (claro) ---------- */
 /* overflow:clip corta o vazamento do logo de fundo SEM criar contêiner de
    rolagem (por isso não quebra o position:sticky, ao contrário do hidden). */
-.alternativas{position:relative;overflow:clip}
+.alternativas{position:relative;overflow:clip;background:#fff url('assets/alt-bg.webp') center bottom/cover no-repeat}
 .alt-inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
 /* Headline fixa (sticky) enquanto os blocos da direita rolam; solta no fim */
 .alt-lead{position:sticky;top:104px;align-self:start}
@@ -230,10 +230,8 @@ h1,h2,h3,h4,.sec-title,.sec-title-sm,.faq-item summary{text-wrap:balance;hyphens
 .alt-lead .sec-title{margin-bottom:34px}
 /* Logo da marca como asset de fundo, logo abaixo da headline (fixa com ela).
    No fundo branco só o traço dourado aparece — o branco do ícone some. */
-.alt-brand{
-  position:absolute;left:-20px;top:212px;z-index:0;pointer-events:none;user-select:none;
-  width:min(46vw,480px);
-}
+/* marca antiga removida: a imagem de fundo da seção assume a marca d'água */
+.alt-brand{display:none}
 .alt-brand svg{display:block;width:100%;height:auto}
 .alt-brand path{fill:#d9d9e2} /* cinza claro, só de fundo — sem nada muito marcado */
 .alt-blocks{display:flex;flex-direction:column;gap:30px}
