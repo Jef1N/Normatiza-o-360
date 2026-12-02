@@ -261,21 +261,15 @@ h1,h2,h3,h4,.sec-title,.sec-title-sm,.faq-item summary{text-wrap:balance;hyphens
 /* ---------- O MÉTODO (escuro) ---------- */
 .metodo-head{max-width:720px;margin-bottom:clamp(48px,6vw,72px)}
 .metodo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,2vw,28px)}
-.method-card{position:relative;aspect-ratio:3/4;border-radius:var(--radius-lg);overflow:hidden;display:flex;isolation:isolate;background:#2f3344}
-.method-card-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;background:#2f3344}
-.method-card-bg.is-placeholder{background:#3b3e4e}
-/* degradê navy: leve tint no topo pra unificar fotos diferentes + escurece a base pro texto */
-.method-card-overlay{position:absolute;inset:0;z-index:1;
-  background:linear-gradient(180deg,rgba(0,1,29,0) 0%,rgba(0,1,29,.04) 40%,rgba(0,1,29,.52) 66%,rgba(0,1,29,.9) 86%,rgba(0,1,29,.96) 100%)}
-.method-card-content{position:relative;z-index:2;margin-top:auto;width:100%;display:flex;flex-direction:column;gap:clamp(16px,2vw,22px);padding:clamp(22px,2.4vw,30px)}
+.method-card{display:flex;flex-direction:column;border-radius:var(--radius-lg);overflow:hidden;background:var(--navy-elev);border:1px solid var(--border-dark);padding:clamp(14px,1.4vw,18px)}
+/* imagem: bloco quadrado no topo do card, sem overlay */
+.method-card-img{aspect-ratio:1/1;border-radius:var(--radius);overflow:hidden;background:#2f3344}
+.method-card-img img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.method-card-content{display:flex;flex-direction:column;gap:clamp(12px,1.4vw,16px);padding:clamp(18px,1.8vw,22px) clamp(6px,.6vw,8px) clamp(6px,.6vw,8px)}
 .method-card-head{display:flex;align-items:center;gap:13px}
 .method-badge{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.55);display:grid;place-items:center;font-size:13px;font-weight:600;color:#fff}
 .method-card-head h3{font-size:clamp(20px,2vw,26px);font-weight:400;color:#fff;letter-spacing:-.01em}
-.method-card-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
-.method-card-desc{font-size:15px;font-weight:300;line-height:1.5;color:rgba(255,255,255,.86);max-width:24ch}
-.method-card-cta{flex:none;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500;color:var(--gold-1);white-space:nowrap}
-.method-card-cta span{transition:transform .2s var(--ease)}
-.method-card-cta:hover span{transform:translateX(4px)}
+.method-card-desc{font-size:15px;font-weight:300;line-height:1.5;color:rgba(255,255,255,.86)}
 
 /* ---------- COMO FUNCIONA (timeline no tema escuro) ---------- */
 .cf-head{max-width:720px;margin:0 auto clamp(8px,1vw,16px);text-align:center}
@@ -624,9 +618,8 @@ h1,h2,h3,h4,.sec-title,.sec-title-sm,.faq-item summary{text-wrap:balance;hyphens
   .hero-sub{margin-top:18px;line-height:1.45}
   .hero-actions{margin-top:18px}
   .metodo-grid{grid-template-columns:1fr;gap:18px}
-  /* card mais alto: sobra mais imagem acima do texto (ancorado embaixo) */
-  .method-card{aspect-ratio:4/5}
-  .method-card-content{padding:clamp(24px,6vw,30px);gap:14px}
+  .method-card{padding:clamp(14px,3.6vw,18px)}
+  .method-card-content{padding:clamp(18px,4.4vw,22px) clamp(6px,1.6vw,10px) clamp(6px,1.6vw,10px);gap:14px}
   .reuniao-inner{grid-template-columns:1fr;gap:36px}
   .mandato-block{grid-template-columns:1fr}
   /* mobile: MacBook abaixo do conteúdo */
