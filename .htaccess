@@ -1,0 +1,7 @@
+# Normatização 360º — página estática (isolada do WordPress da raiz).
+# Desliga o mod_rewrite nesta pasta para que as regras do WordPress
+# (public_html/.htaccess) não interfiram nos arquivos estáticos daqui.
+RewriteEngine Off
+
+# Arquivo padrão da pasta.
+DirectoryIndex index.html
